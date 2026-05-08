@@ -1,0 +1,199 @@
+body {
+    background-image: url("Imagens/FUNDO.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Tahoma", Geneva, Verdana, sans-serif;
+    padding: 20px;
+    margin: 0;
+    background-color: #3A6EA5;
+}
+
+#página {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.eu {
+    border-radius: 50%;
+    object-fit: cover;
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+    border: 3px solid #D4D0C8;
+}
+
+.eu:hover {
+    border-color: #0A246A;
+}
+
+/* ESTILO JANELAS */
+.janela-xp {
+    background: #ECE9D8;
+    border: 3px solid;
+    border-color: #F4F0E5 #404040 #404040 #F4F0E5;
+    margin: 15px 0;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 8px 8px 4px 4px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.janela-titulo {
+    background: linear-gradient(90deg, #0A246A 0%, #3A6EA5 100%);
+    padding: 8px 12px;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 4px 4px 0 0;
+}
+
+.janela-conteudo {
+    padding: 15px;
+    background: #ECE9D8;
+    color: #000;
+    text-align: center;
+}
+
+.janela-conteudo h1 {
+    color: #0A246A;
+    font-size: 18px;
+    border-bottom: 2px solid #0A246A;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.janela-conteudo h2 {
+    color: #1E3A6E;
+    font-size: 16px;
+    margin: 15px 0 8px 0;
+    font-weight: bold;
+}
+
+.janela-conteudo p {
+    margin: 8px 0;
+    line-height: 1.5;
+    font-size: 13px;
+}
+
+/* BOTOES */
+button {
+    background: #D4D0C8;
+    border: 2px solid;
+    border-color: #F4F0E5 #404040 #404040 #F4F0E5;
+    padding: 5px 15px;
+    font-family: "Tahoma", "MS Sans Serif", sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+    margin: 3px;
+    color: #000;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover {
+    background: #ECE9D8;
+    border-color: #404040 #F4F0E5 #F4F0E5 #404040;
+}
+
+button:disabled {
+    color: #808080;
+    border-color: #C0C0C0 #808080 #808080 #C0C0C0;
+    cursor: default;
+}
+
+/* LINKS */
+a {
+    color: #0000EE;
+    text-decoration: underline;
+    background: transparent;
+    border: none;
+    padding: 2px 0;
+    font-size: 13px;
+}
+
+a:visited {
+    color: #551A8B;
+}
+
+a:hover {
+    background: transparent;
+    border: none;
+    color: #FF0000;
+}
+
+/* VIDEOS */
+video {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #808080;
+    background: #000;
+    margin: 10px 0;
+}
+
+/* IMAGENS */
+img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #D4D0C8;
+}
+
+/* JANELA HI  */
+.janela-alerta {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 350px;
+    z-index: 1000;
+    display: none;
+}
+
+.janela-alerta .janela-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.icone-xp {
+    width: 32px;
+    height: 32px;
+    background: #0A246A;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.icone-xp::after {
+    content: "i";
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.btn-ok {
+    min-width: 80px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVI BLABLABLA */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .janela-conteudo {
+        padding: 10px;
+    }
+    
+    video {
+        width: 100% !important;
+        height: auto !important;
+    }
+}

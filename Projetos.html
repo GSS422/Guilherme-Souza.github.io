@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guilherme | Projetos</title>
+    <link rel="icon" type="image/png" href="Imagens/icon.png">
+    <link rel="stylesheet" href="Estilo.css">
+</head>
+<body>
+    <div id="página" onclick="mouse()">
+    
+    <div class="janela-xp inicio">
+        <div class="janela-titulo">
+            <span>Início</span>
+        </div>
+        <div class="janela-conteudo">
+            <img src="Imagens/FOTO MINHA.jpg" onclick="hi()" class="eu" style="height: 300px; width: 300px;">
+            <p>Ele/Dele - 28/04/2012 - GSS (CJ)</p>
+            <p>Atualmente no 9º Ano do SESI 438 Cajamar</p>
+            <Button onclick="mu()" id="Tocar"> Tocar música </Button> 
+            <Button onclick="mu2()" id="Pausar"> Pausar </Button>
+            <Button onclick="mu3()" id="Reiniciar"> Reiniciar </Button>
+        </div>
+    </div>
+
+    <div class="janela-xp Projetos">
+        <div class="janela-titulo">
+            <span>Projetos</span>
+        </div>
+        <div class="janela-conteudo">
+            <h1>Projetos</h1>
+
+            <h1>SITES</h1>
+
+            <h2> SPRITEFY </h2>
+            <p>Esse foi o meu primeiro site com funções e com cara
+            de ser um SITE de verdade <br> fiz ele inspirado no Spotify
+            com as músicas de jogos que eu gosto <br> com esse projeto eu aprendi
+            muito sobre JavaScript e front-end dos sites <br>
+            Vídeo(↓)
+            </p>
+            <video class="video-site" width="500" height="360" controls>
+                <source src="Vídeos/SPOTIFY.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video>
+
+            <h1> PROGRAMAS </h1>
+
+            <h2> CALCULADORA </h2>
+            <p>Foi o meu primeiro projeto usando o tkinter do Python...
+            não tem o que falar <br> todo mundo já fez uma calculadora
+            <br>
+            Vídeo(↓)
+            </p>
+            <video class="video-site" width="500" height="360" controls>
+                <source src="Vídeos/CALCULADORA.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video>
+
+            <h1> JOGOS </h1>
+
+            <h2> PRIMEIRO JOGO </h2>
+            <p>Esse foi o meu primeiro projeto de programação que fiz no meu curso da CTRL+PLAY
+            <br> ele é só um jogo de nave bem básico com vários memes e etc. 
+            Feito no Scratch, um site de programação para crianças e adolescentes  <br> 
+            <br>
+            Vídeo(↓)
+            </p>
+            <video class="video-site" width="500" height="360" controls>
+                <source src="Vídeos/SCRATCH.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video>
+
+            <h2> ORDER DEMO </h2>
+            <p>Esse é uma demo muito, muito ruim do meu projeto <br>
+            dos sonhos, um jogo de tiro inspirado no meu jogo favorito <br>
+            ULTRAKILL. Fazer esse jogo é o maior sonho da minha vida <br>
+            Vídeo(↓)
+            </p>
+            <video class="video-site" width="500" height="360" controls>
+                <source src="Vídeos/ORDER_DEMO.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video>
+
+            <!--Coloque mais outros projetos placeholders aqui para eu editar o texto e imagem depois-->
+
+            <a href="Página_Principal.html"><br>Volte à Página Principal</a>
+        </div>
+    </div>
+
+    <div id="janela-alerta" class="janela-xp janela-alerta" style="display: none;">
+        <div class="janela-titulo">
+            <span>Informação do Sistema</span>
+        </div>
+        <div class="janela-conteudo">
+            <div class="icone-xp"></div>
+            <p id="texto-alerta"></p>
+            <button onclick="fecharJanelaAlerta()" class="btn-ok">OK</button>
+        </div>
+    </div>
+
+    </div>
+    
+    <script src="Página_Principal.js" defer></script>
+</body>
+</html>
